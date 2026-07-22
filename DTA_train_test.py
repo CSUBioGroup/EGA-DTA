@@ -98,7 +98,7 @@ def main():
         'dataset': dataset_name,
         'lr': 1e-4, 
         'batch_size': 512, 
-        'num_epochs': 1000,
+        'num_epochs': 300,
         'patience': 100,
         'clip_grad': 1.0,
         'esm_dim': esm_dim, 
