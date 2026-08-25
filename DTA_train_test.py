@@ -124,7 +124,7 @@ def main():
     model = EnhancedGATNet(
         output_dim=config['output_dim'],
         dropout=config['dropout'],
-        esm_dim=config['esm_dim'] # 传入正确维度
+        esm_dim=config['esm_dim'] 
     ).to(device)
 
     optimizer = optim.AdamW(model.parameters(), lr=config['lr'], weight_decay=1e-4)
